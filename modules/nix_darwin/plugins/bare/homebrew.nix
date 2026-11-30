@@ -66,6 +66,7 @@
       "godot"
       "audacity"
       "chatgpt"
+      "tailscale"
       "zed"
       "sioyek"
       "utm"
