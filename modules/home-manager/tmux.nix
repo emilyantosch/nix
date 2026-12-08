@@ -22,6 +22,10 @@ in
       bind l select-pane -R
       bind j select-pane -D
       bind k select-pane -U
+      bind -r < resize-pane -L 5
+      bind -r > resize-pane -R 5
+      bind -r - resize-pane -D 5
+      bind -r + resize-pane -U 5
       unbind [
       bind-key v copy-mode
       bind-key -T copy-mode-vi v send-keys -X begin-selection
